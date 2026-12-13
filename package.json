@@ -1,0 +1,22 @@
+{
+  "name": "carbon-credit-serial-parser",
+  "version": "0.1.0",
+  "description": "Parse Verra VCS, Gold Standard, ACR and CAR carbon credit serial numbers into registry, project, vintage and block fields.",
+  "main": "carbon_serial.js",
+  "files": [
+    "carbon_serial.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "verra",
+    "gold-standard",
+    "carbon-credit",
+    "serial-number"
+  ],
+  "license": "MIT",
+  "homepage": "https://offsetmap.com/tools/carbon-credit-serial-number-decoder"
+}

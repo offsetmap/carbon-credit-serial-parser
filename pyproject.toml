@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offsetmap-serial"
+version = "0.1.0"
+description = "Parse Verra VCS, Gold Standard, ACR and CAR carbon credit serial numbers."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["verra", "gold-standard", "carbon-credit", "serial-number"]
+
+[project.urls]
+Homepage = "https://offsetmap.com/tools/carbon-credit-serial-number-decoder"
+
+[tool.setuptools]
+py-modules = ["carbon_serial"]
