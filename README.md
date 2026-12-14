@@ -1,5 +1,7 @@
 # carbon-credit-serial-parser
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25175448.svg)](https://doi.org/10.5281/zenodo.25175448)
+
 Parse carbon credit serial numbers from four public registries into their fields: registry, program, project ID, vintage, country, and the credit count of a block. Two ports of the same parser, with the same output:
 
 - `carbon_serial.js`: one dependency-free file, for browsers (`window.CarbonSerial`), Node (`require`) and bundlers (UMD).
